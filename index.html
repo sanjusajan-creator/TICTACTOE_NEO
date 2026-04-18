@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Neo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+        <div class="blob blob3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>TIC<span>TAC</span>TOE</h1>
+            <div class="sub-header">NEO EDITION</div>
+        </header>
+
+        <div class="mode-selector">
+            <button id="pvp-btn" class="mode-btn active">
+                <span class="icon">👥</span> PvP
+            </button>
+            <button id="pva-btn" class="mode-btn">
+                <span class="icon">🤖</span> vs AI
+            </button>
+        </div>
+
+        <div class="turn-indicator">
+            <div class="player-indicator x active" id="indicator-x">
+                <span class="mark">X</span>
+                <span class="label">Player X</span>
+            </div>
+            <div class="player-indicator o" id="indicator-o">
+                <span class="mark">O</span>
+                <span class="label">Player O</span>
+            </div>
+        </div>
+
+        <div class="board-container">
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </div>
+
+        <div class="game-status" id="status">Your turn, Player X</div>
+
+        <div class="scoreboard">
+            <div class="score-card x">
+                <div class="score-label">X WINS</div>
+                <div id="score-x" class="score-value">0</div>
+            </div>
+            <div class="score-card draw">
+                <div class="score-label">DRAWS</div>
+                <div id="score-draw" class="score-value">0</div>
+            </div>
+            <div class="score-card o">
+                <div class="score-label">O WINS</div>
+                <div id="score-o" class="score-value">0</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="reset-btn" class="control-btn secondary">Reset Board</button>
+            <button id="new-game-btn" class="control-btn primary">New Game</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
